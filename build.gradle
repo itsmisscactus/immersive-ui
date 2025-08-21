@@ -27,6 +27,10 @@ subprojects {
             name = "OctoStudios"
             url = uri("https://maven.octo-studios.com/releases")
         }
+        maven {
+            name = "JitPack"
+            url = uri("https://jitpack.io")
+        }
     }
 
     dependencies {

@@ -71,7 +71,7 @@ public abstract class AbstractContainerScreenMixin {
     @Unique
     float timer;
 
-    @Inject(method = "render", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/screens/inventory/AbstractContainerScreen;renderBg(Lnet/minecraft/client/gui/GuiGraphics;FII)V"))
+    @Inject(method = "render", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/screens/Screen;render(Lnet/minecraft/client/gui/GuiGraphics;IIF)V"))
     public void renderBg(GuiGraphics guiGraphics, int i, int j, float f, CallbackInfo ci) {
         if (VariableStorage.shakeScreen) {
             VariableStorage.shakeScreen = false;
